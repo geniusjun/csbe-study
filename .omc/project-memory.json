@@ -1,0 +1,99 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1796623301516,
+  "projectRoot": "/Users/geniusjun/dev/study/csbe-study",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": "^3.11",
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "poetry",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "scripts",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "csbe_study": {
+      "path": "csbe_study",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1796623301511,
+      "keyFiles": [
+        "__init__.py",
+        "main.py"
+      ]
+    },
+    "k6": {
+      "path": "k6",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796623301511,
+      "keyFiles": []
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 3,
+      "lastAccessed": 1796623301512,
+      "keyFiles": [
+        "__init__.py",
+        "seed_ch14.py",
+        "seed_ch16.py"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1796623301512,
+      "keyFiles": [
+        "__init__.py",
+        "conftest.py"
+      ]
+    },
+    "k6/data": {
+      "path": "k6/data",
+      "purpose": "Data files",
+      "fileCount": 6,
+      "lastAccessed": 1796623301512,
+      "keyFiles": [
+        "240712_complex_list_performance.js",
+        "240712_complex_set_performance.js",
+        "240712_list_performance.js"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
