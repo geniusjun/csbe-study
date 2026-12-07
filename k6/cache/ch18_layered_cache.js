@@ -5,7 +5,7 @@ import { check, sleep } from 'k6';
 // Local Cache가 Redis 호출을 얼마나 줄이는지 확인한다.
 // 사용법: k6 run ch18_layered_cache.js
 
-const BASE_URL = 'http://127.0.0.1:8765/lcache';
+const BASE_URL = 'http://127.0.0.1:8000/lcache';
 
 // 테스트용 주소 키워드 (MOCK_ADDRESSES에 존재하는 키)
 const KEYWORDS = [

@@ -6,7 +6,7 @@ import { check } from 'k6';
 // 인덱스 추가 전/후 각각 실행해서 비교한다
 // 사용법: k6 run ch14_index_performance.js
 
-const BASE_URL = 'http://127.0.0.1:8765/index';
+const BASE_URL = 'http://127.0.0.1:8000/index';
 
 export const options = {
     scenarios: {

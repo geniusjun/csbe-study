@@ -7,7 +7,7 @@ import { Counter } from 'k6/metrics';
 // 재고 10개인 상품에 20명이 동시 구매 요청
 // 사용법: k6 run ch15_concurrency_control.js
 
-const BASE_URL = 'http://127.0.0.1:8765/tx';
+const BASE_URL = 'http://127.0.0.1:8000/tx';
 
 const naivePurchased = new Counter('naive_purchased');
 const naiveSoldOut = new Counter('naive_sold_out');

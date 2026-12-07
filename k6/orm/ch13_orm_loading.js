@@ -5,7 +5,7 @@ import { check, sleep } from 'k6';
 // Lazy Loading(N+1) vs joinedload(JOIN) vs subqueryload(서브쿼리)
 // 사용법: k6 run ch13_orm_loading.js
 
-const BASE_URL = 'http://127.0.0.1:8765/orm';
+const BASE_URL = 'http://127.0.0.1:8000/orm';
 
 export const options = {
     scenarios: {

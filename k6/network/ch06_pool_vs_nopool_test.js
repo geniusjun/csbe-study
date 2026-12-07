@@ -5,7 +5,7 @@ import { sleep } from 'k6';
 // QueuePool(size=10) vs NullPool로 동일 쿼리 실행 시 Throughput/Latency 비교
 // 사용법: k6 run ch06_pool_vs_nopool_test.js
 
-const BASE_URL = 'http://127.0.0.1:8765/network';
+const BASE_URL = 'http://127.0.0.1:8000/network';
 
 export const options = {
     scenarios: {

@@ -5,7 +5,7 @@ import { check, sleep } from 'k6';
 // Cache-Aside 기본 성능 -> Stampede(방어 없음) -> Mutex Lock(방어)
 // 사용법: k6 run ch17_cache_stampede.js
 
-const BASE_URL = 'http://127.0.0.1:8765/cache';
+const BASE_URL = 'http://127.0.0.1:8000/cache';
 
 export const options = {
     scenarios: {

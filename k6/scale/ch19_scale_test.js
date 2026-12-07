@@ -6,7 +6,7 @@ import { check, sleep } from 'k6';
 // Bottleneck만 해소하면 throughput이 극적으로 올라간다.
 // 사용법: k6 run ch19_scale_test.js
 
-const BASE_URL = 'http://127.0.0.1:8765/scale';
+const BASE_URL = 'http://127.0.0.1:8000/scale';
 
 export const options = {
     scenarios: {

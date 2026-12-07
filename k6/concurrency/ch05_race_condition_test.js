@@ -5,7 +5,7 @@ import { sleep } from 'k6';
 // unsafe와 safe를 순차적으로 비교한다
 // 사용법: k6 run ch05_race_condition_test.js
 
-const BASE_URL = 'http://127.0.0.1:8765/concurrency';
+const BASE_URL = 'http://127.0.0.1:8000/concurrency';
 
 export const options = {
     scenarios: {

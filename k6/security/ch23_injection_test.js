@@ -6,7 +6,7 @@ import { check, sleep } from 'k6';
 // 방어 여부를 비교한다.
 // 사용법: k6 run ch23_injection_test.js
 
-const BASE_URL = 'http://127.0.0.1:8765/security';
+const BASE_URL = 'http://127.0.0.1:8000/security';
 
 export const options = {
     scenarios: {

@@ -6,7 +6,7 @@ import { Counter } from 'k6/metrics';
 // pool_size=3인 엔진에 10 VUs가 동시 요청 → Pool 고갈 재현
 // 사용법: k6 run ch06_pool_exhaustion_test.js
 
-const BASE_URL = 'http://127.0.0.1:8765/network';
+const BASE_URL = 'http://127.0.0.1:8000/network';
 
 const poolExhausted = new Counter('pool_exhausted');
 const poolSuccess = new Counter('pool_success');

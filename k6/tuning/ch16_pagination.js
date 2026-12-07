@@ -6,7 +6,7 @@ import { check, sleep } from 'k6';
 // Cursor: 동일 위치를 WHERE 조건으로 직접 접근 → 인덱스 활용
 // 사용법: k6 run ch16_pagination.js
 
-const BASE_URL = 'http://127.0.0.1:8765/tuning';
+const BASE_URL = 'http://127.0.0.1:8000/tuning';
 
 // 커서 기반 테스트에 쓸 변수
 // setup에서 마지막 페이지 근처의 커서를 미리 조회해둔다
